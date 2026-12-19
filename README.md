@@ -47,3 +47,6 @@ This is an unofficial convenience wrapper, not a new exploit.
 Lantern root and Rootbeer payload: [Rootbeer Group](https://github.com/mlsplays/ROOTBEER-Lantern)
 
 Runtime Magisk: Singularity Magisk
+
+feel free to support me on kofi 
+ko-fi.com/calvinprior
